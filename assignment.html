@@ -1,0 +1,140 @@
+  SECTION   AAAAAAAAAAAAAAA.......
+
+1....................
+a class is a bluprint used to create objects.
+
+class Student {
+    constructor(name) {
+        this.name = name;
+    }
+}
+
+2...............................
+class is a blueprint 
+object is created from a class.
+
+class Car {
+}
+
+let car1 = new Car();
+
+3.................................
+Constructor is a special method. 
+It runs automatically when we create an object. 
+It is used to set values.
+
+4...................................
+this refers to the current object.
+ It is used to access object properties.
+
+5................................
+Inheritance means one class can use the properties and methods of another class. 
+We use the extends keyword.
+
+   SECTION   BBBBBBBBBBBBBBBBBBBBBBB.......
+
+6......................................
+class Person {
+    constructor(name, age, city) {
+        this.name = name;
+        this.age = age;
+        this.city = city;
+    }
+
+    display() {
+        console.log(this.name);
+        console.log(this.age);
+        console.log(this.city);
+    }
+}
+
+let p1 = new Person("Gourav", 20, "Rohtak");
+let p2 = new Person("Rahul", 22, "Delhi");
+
+p1.display();
+p2.display();
+
+7..........................................
+class Student {
+    constructor(name, roll, course) {
+        this.name = name;
+        this.roll = roll;
+        this.course = course;
+    }
+
+    displayDetails() {
+        console.log("Name:", this.name);
+        console.log("Roll:", this.roll);
+        console.log("Course:", this.course);
+    }
+}
+
+let s1 = new Student("Gourav", 101, "BCA");
+
+s1.displayDetails();
+
+8..........................................
+class Rectangle {
+    constructor(length, width) {
+        this.length = length;
+        this.width = width;
+    }
+
+    calculateArea() {
+        return this.length * this.width;
+    }
+
+    calculatePerimeter() {
+        return 2 * (this.length + this.width);
+    }
+}
+
+let r1 = new Rectangle(10, 5);
+
+console.log("Area:", r1.calculateArea());
+console.log("Perimeter:", r1.calculatePerimeter());
+
+
+9.............................................
+class Employee {
+    constructor(name, salary, department) {
+        this.name = name;
+        this.salary = salary;
+        this.department = department;
+    }
+
+    display() {
+        console.log(this.name);
+        console.log(this.salary);
+        console.log(this.department);
+    }
+}
+
+let e1 = new Employee("Gourav", 20000, "IT");
+let e2 = new Employee("Rahul", 25000, "HR");
+let e3 = new Employee("Aman", 30000, "Sales");
+
+e1.display();
+e2.display();
+e3.display();
+
+10.............................................
+class Car {
+    constructor(brand, model, color) {
+        this.brand = brand;
+        this.model = model;
+        this.color = color;
+    }
+
+    start() {
+        console.log(this.brand + " car is starting");
+    }
+}
+
+let c1 = new Car("Tata", "Nexon", "Black");
+let c2 = new Car("Toyota", "Fortuner", "White");
+let c3 = new Car("Maruti", "Swift", "Red");
+
+c1.start();
+c2.start();
+c3.start();
