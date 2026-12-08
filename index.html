@@ -1,110 +1,272 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>English Tutor - Professional English for Developers</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>JavaScript DOM Practice</title>
 </head>
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-brand">
-                <span class="brand-icon">ET</span>
-                English Tutor
-            </a>
-            <button class="nav-toggle" id="navToggle">☰</button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
-                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
-                <li><a href="practice.html" class="nav-link">Practice</a></li>
-                <li><a href="vocabulary.html" class="nav-link">Vocabulary</a></li>
-                <li><a href="quizzes.html" class="nav-link">Quizzes</a></li>
-                <li><a href="ai-tutor.html" class="nav-link">AI Tutor</a></li>
-                <li><a href="progress.html" class="nav-link">Progress</a></li>
-                <li><a href="settings.html" class="nav-link">Settings</a></li>
-                <li><a href="#" class="nav-link btn-logout" id="logoutBtn">Logout</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <main class="main-content">
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Master Professional English for Software Development</h1>
-                <p class="hero-subtitle">
-                    Improve your English communication skills for internships, coding teams,
-                    meetings, emails, interviews, and documentation.
-                </p>
-                <div class="hero-buttons">
-                    <a href="signup.html" class="btn btn-primary">Get Started Free</a>
-                    <a href="login.html" class="btn btn-secondary">Login</a>
-                </div>
-            </div>
-        </section>
+<h1>JavaScript DOM Practice</h1>
 
-        <section class="features">
-            <h2>What You Will Learn</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">📧</div>
-                    <h3>Email Writing</h3>
-                    <p>Write professional emails to teammates, managers, and clients.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💬</div>
-                    <h3>Speaking Practice</h3>
-                    <p>Practice standup updates, presentations, and team communication.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📝</div>
-                    <h3>Interview Prep</h3>
-                    <p>Prepare for technical interviews with common questions and answers.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📚</div>
-                    <h3>Technical Vocabulary</h3>
-                    <p>Learn essential terms for Git, APIs, databases, and web development.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">✅</div>
-                    <h3>Interactive Quizzes</h3>
-                    <p>Test your knowledge with multiple question types.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🤖</div>
-                    <h3>AI Chat Tutor</h3>
-                    <p>Get real-time corrections and professional writing suggestions.</p>
-                </div>
-            </div>
-        </section>
+<hr>
 
-        <section class="topics">
-            <h2>Topics Covered</h2>
-            <div class="topics-list">
-                <span class="topic-tag">Git & GitHub</span>
-                <span class="topic-tag">API Documentation</span>
-                <span class="topic-tag">Bug Reports</span>
-                <span class="topic-tag">Pull Requests</span>
-                <span class="topic-tag">Standup Updates</span>
-                <span class="topic-tag">Slack Messages</span>
-                <span class="topic-tag">Client Communication</span>
-                <span class="topic-tag">Technical Writing</span>
-            </div>
-        </section>
-    </main>
+<!-- Q1 -->
+<h3>1. Change Heading</h3>
+<h2 id="q1">Hello Students</h2>
+<button onclick="document.getElementById('q1').innerText='Welcome to JavaScript'">Change</button>
 
-    <footer class="footer">
-        <p>&copy; 2026 English Tutor. Built for developers, by developers.</p>
-    </footer>
+<hr>
 
-    <script src="js/auth.js"></script>
-    <script>
-        // Redirect to dashboard if already logged in
-        if (isLoggedIn() && !window.location.pathname.includes('dashboard')) {
-            // User is logged in, show appropriate navigation
-        }
-    </script>
+<!-- Q2 -->
+<h3>2. Change Paragraph</h3>
+<p id="q2">Hello</p>
+<button onclick="document.getElementById('q2').innerText='I am learning DOM'">Change</button>
+
+<hr>
+
+<!-- Q3 -->
+<h3>3. Yellow Background</h3>
+<button onclick="document.body.style.backgroundColor='yellow'">Yellow</button>
+
+<hr>
+
+<!-- Q4 -->
+<h3>4. Change Heading Color</h3>
+<h2 id="q4">Hello Students</h2>
+<button onclick="document.getElementById('q4').style.color='red'">Red Color</button>
+
+<hr>
+
+<!-- Q5 -->
+<h3>5. Hide Paragraph</h3>
+<p id="q5">This is my paragraph</p>
+<button onclick="document.getElementById('q5').style.display='none'">Hide</button>
+
+<hr>
+
+<!-- Q6 -->
+<h3>6. Alert Message</h3>
+<button onclick="alert('Welcome Students')">Click Me</button>
+
+<hr>
+
+<!-- Q7 -->
+<h3>7. Change Font Size</h3>
+<h2 id="q7">Hello Students</h2>
+<button onclick="document.getElementById('q7').style.fontSize='40px'">Change Size</button>
+
+<hr>
+
+<!-- Q8 -->
+<h3>8. Green Background</h3>
+<p id="q8">Hello Students</p>
+<button onclick="document.getElementById('q8').style.backgroundColor='green'">Green</button>
+
+<hr>
+
+<!-- Q9 -->
+<h3>9. Black Background</h3>
+<button onclick="document.body.style.backgroundColor='black'; document.body.style.color='white'">Black</button>
+<button onclick="document.body.style.backgroundColor='white'; document.body.style.color='black'">Reset</button>
+
+<hr>
+
+<!-- Q10 -->
+<h3>10. Change Image Width</h3>
+<img id="q10" src="https://placehold.co/150x100" width="150" alt="Sample">
+<br>
+<button onclick="document.getElementById('q10').style.width='300px'">Change Width</button>
+
+<hr>
+
+<!-- Q11 -->
+<h3>11. Get Element By ID</h3>
+<h2 id="q11">Old Heading</h2>
+<button onclick="document.getElementById('q11').innerText='New Heading'">Change</button>
+
+<hr>
+
+<!-- Q12 -->
+<h3>12. Query Selector</h3>
+<p class="first">First Paragraph</p>
+<p>Second Paragraph</p>
+<button onclick="document.querySelector('.first').innerText='Changed Paragraph'">Change First</button>
+
+<hr>
+
+<!-- Q13 -->
+<h3>13. Make Bold</h3>
+<p id="q13">Hello Students</p>
+<button onclick="document.getElementById('q13').style.fontWeight='bold'">Bold</button>
+
+<hr>
+
+<!-- Q14 -->
+<h3>14. Hide Heading</h3>
+<h2 id="q14">Welcome Students</h2>
+<button onclick="document.getElementById('q14').style.display='none'">Hide</button>
+
+<hr>
+
+<!-- Q15 -->
+<h3>15. Change Text Every Click</h3>
+<p id="q15">Hello</p>
+<button onclick="changeText()">Change Text</button>
+
+<script>
+let count = 0;
+
+function changeText() {
+    count++;
+
+    if (count % 2 == 1) {
+        document.getElementById("q15").innerText = "Welcome Students";
+    } else {
+        document.getElementById("q15").innerText = "Hello";
+    }
+}
+</script>
+
+<hr>
+
+
+<!-- Q1 -->
+<h3>1. Counter</h3>
+<h2 id="counter">0</h2>
+<button onclick="increase()">Increase</button>
+<button onclick="decrease()">Decrease</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+let number = 0;
+
+function increase() {
+    number++;
+    document.getElementById("counter").innerText = number;
+}
+
+function decrease() {
+    number--;
+    document.getElementById("counter").innerText = number;
+}
+
+function reset() {
+    number = 0;
+    document.getElementById("counter").innerText = number;
+}
+</script>
+
+<hr>
+
+<!-- Q2 -->
+<h3>2. Light Bulb</h3>
+<h1 id="bulb">⚫</h1>
+<button onclick="document.getElementById('bulb').innerText='💡'">ON</button>
+<button onclick="document.getElementById('bulb').innerText='⚫'">OFF</button>
+
+<hr>
+
+<!-- Q3 -->
+<h3>3. Username Form</h3>
+<input type="text" id="username" placeholder="Enter Username">
+<button onclick="showName()">Submit</button>
+<p id="result"></p>
+
+<script>
+function showName() {
+    let name = document.getElementById("username").value;
+    document.getElementById("result").innerText = "Welcome " + name;
+}
+</script>
+
+<hr>
+
+<!-- Q4 -->
+<h3>4. Input Text in Heading</h3>
+<input type="text" id="userText" placeholder="Enter Text">
+<button onclick="showText()">Display</button>
+<h2 id="heading"></h2>
+
+<script>
+function showText() {
+    let text = document.getElementById("userText").value;
+    document.getElementById("heading").innerText = text;
+}
+</script>
+
+<hr>
+
+<!-- Q5 -->
+<h3>5. Change Theme</h3>
+<button onclick="document.body.style.backgroundColor='black'; document.body.style.color='white'">Dark Theme</button>
+<button onclick="document.body.style.backgroundColor='white'; document.body.style.color='black'">Light Theme</button>
+
+<hr>
+
+<!-- Q6 -->
+<h3>6. Change Button Text</h3>
+<button id="myBtn" onclick="this.innerText='Clicked!'">Click Me</button>
+
+<hr>
+
+<!-- Q7 -->
+<h3>7. Change First Fruit</h3>
+<ul>
+    <li id="fruit">Apple</li>
+    <li>Banana</li>
+    <li>Orange</li>
+</ul>
+<button onclick="document.getElementById('fruit').innerText='Mango'">Change Fruit</button>
+
+<hr>
+
+<!-- Q8 -->
+<h3>8. Display Number</h3>
+<input type="number" id="num" placeholder="Enter Number">
+<button onclick="showNumber()">Submit</button>
+<p id="numberResult"></p>
+
+<script>
+function showNumber() {
+    let num = document.getElementById("num").value;
+    document.getElementById("numberResult").innerText = num;
+}
+</script>
+
+<hr>
+
+<!-- Q9 -->
+<h3>9. Increase Font Size</h3>
+<p id="font">Hello Students</p>
+<button onclick="increaseFont()">Increase Size</button>
+
+<script>
+let size = 16;
+
+function increaseFont() {
+    size = size + 2;
+    document.getElementById("font").style.fontSize = size + "px";
+}
+</script>
+
+<hr>
+
+
+<h3>10. Show Hide Password</h3>
+<input type="password" id="pass" placeholder="Enter Password">
+<button onclick="showPassword()">Show / Hide</button>
+
+<script>
+function showPassword() {
+    let password = document.getElementById("pass");
+
+    if (password.type == "password") {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+}
+</script>
+
 </body>
 </html>
